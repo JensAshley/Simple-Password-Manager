@@ -1,0 +1,1 @@
+Simple encrypted password manager that runs locally on your computer. There is a database that stores all the users and each user has their own table of sites each having that sites username and password. Password is also hashed, so access to database doesn't just allow people to steal passwords. Users can add, get, delete, and upddate the password for specific sites.
